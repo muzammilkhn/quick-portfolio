@@ -271,7 +271,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://tlxmobility.com/tmx-sd/"
+          url: "https://tlxmobility.com/"
         }
       ]
     }
