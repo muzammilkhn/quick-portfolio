@@ -25,8 +25,7 @@ const greeting = {
   subTitle: emoji(
     "Turning coffee ☕ into high-performance mobile apps. Flutter & Android developer with 6+ years of battle-tested experience."
   ),
-  resumeLink:
-    "https://drive.google.com/file/d/11SXmpJAVbDC_l3Njl3giXEb88HlhVVr1/view?usp=sharing", // Set to empty to hide the button
+  resumeLink: "", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -233,7 +232,7 @@ To know how to get github key look at readme.md */
 
 const openSource = {
   showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
@@ -404,7 +403,7 @@ const resumeSection = {
   subtitle: "Feel free to download my resume",
 
   // Please Provide with Your Podcast embeded Link
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
