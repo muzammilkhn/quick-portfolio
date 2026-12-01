@@ -25,7 +25,7 @@ const greeting = {
   subTitle: emoji(
     "Turning coffee ☕ into high-performance mobile apps. Flutter & Android developer with 6+ years of battle-tested experience."
   ),
-  resumeLink: "", // Set to empty to hide the button
+  resumeLink: "https://drive.google.com/file/d/1N6JW5PViGU1UWRqNIu-PynRln7xmWFLs/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -403,7 +403,7 @@ const resumeSection = {
   subtitle: "Feel free to download my resume",
 
   // Please Provide with Your Podcast embeded Link
-  display: false // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
