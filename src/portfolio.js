@@ -23,7 +23,7 @@ const greeting = {
   username: "Muzammil",
   title: "Hi all, I'm Muzammil",
   subTitle: emoji(
-    "Turning coffee ☕ into high-performance mobile apps. Flutter & Android developer with 6+ years of battle-tested experience."
+    "Turning coffee ☕ into high-performance mobile apps and intelligent AI agents. Flutter Engineer × Agentic AI Developer with 7+ years of battle-tested experience."
   ),
   resumeLink: "https://drive.google.com/file/d/1N6JW5PViGU1UWRqNIu-PynRln7xmWFLs/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
@@ -46,7 +46,7 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "CRAZY MOBILE APP DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  subTitle: "A CRAZY SOFTWARE ENGINEER BUILDING MOBILE APPS, TRAINING AI AGENTS & AUTOMATING THE IMPOSSIBLE.",
   skills: [
     emoji(
       "⚡ Build high-performance mobile apps using Flutter and native Android/iOS that are fast, smooth, and user-loved"
@@ -56,7 +56,10 @@ const skillsSection = {
       "☁️ Handle backend & cloud workflows with SQL/NoSQL databases, cloud services, and modern tooling"
     ),
     emoji(
-      "🚀 Ship production-ready apps on time—thriving in fast-paced teams with a strong delivery mindset"
+      "🤖 Build intelligent AI agents and multi-agent workflows with LangChain, LangGraph and autonomous orchestration."
+    ),
+    emoji(
+      "📚 Build context-aware RAG systems with document processing, embeddings, vector search and AI-powered applications."
     )
   ],
 
@@ -64,74 +67,60 @@ const skillsSection = {
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
-    {
-      skillName: "Flutter",
-      svgIcon: require("./assets/images/flutterLogo.svg").default
-    },
-    {
-      skillName: "Android",
-      fontAwesomeClassname: "fab fa-android"
-    },
-    {
-      skillName: "Apple",
-      fontAwesomeClassname: "fab fa-apple"
-    },
-    {
-      skillName: "Google Play",
-      fontAwesomeClassname: "fab fa-google-play"
-    },
-    {
-      skillName: "App Store",
-      fontAwesomeClassname: "fab fa-app-store"
-    },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
-      skillName: "Java",
-      fontAwesomeClassname: "fab fa-java"
-    },
-    {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
-    },
-    {
-      skillName: "Python",
-      fontAwesomeClassname: "fab fa-python"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "dotnet",
-      fontAwesomeClassname: "fas fa-code"
-    },
-    {
-      skillName: "Vertex AI",
-      fontAwesomeClassname: "fab fa-google"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "Apple Pay",
-      fontAwesomeClassname: "fab fa-apple-pay"
-    },
-    {
-      skillName: "Google Pay",
-      fontAwesomeClassname: "fab fa-google"
-    },
-    {
-      skillName: "Github",
-      fontAwesomeClassname: "fab fa-github"
-    },
-    {
-      skillName: "Bitbucket",
-      fontAwesomeClassname: "fab fa-bitbucket"
-    }
+    // Row 1 — Mobile applications stack
+    [
+      {
+        skillName: "Flutter",
+        svgIcon: require("./assets/images/flutterLogo.svg").default
+      },
+      {
+        skillName: "Android",
+        fontAwesomeClassname: "fab fa-android"
+      },
+      {
+        skillName: "iOS",
+        fontAwesomeClassname: "fab fa-apple"
+      },
+      {
+        skillName: "Google Play",
+        fontAwesomeClassname: "fab fa-google-play"
+      },
+      {
+        skillName: "App Store",
+        fontAwesomeClassname: "fab fa-app-store"
+      },
+      {
+        skillName: ".NET",
+        fontAwesomeClassname: "fas fa-code"
+      }
+    ],
+    // Row 2 — AI agents & autonomous workflows
+    [
+      {
+        skillName: "Python",
+        fontAwesomeClassname: "fab fa-python"
+      },
+      {
+        skillName: "LangChain",
+        svgIcon: require("./assets/images/langchainLogo.svg").default
+      },
+      {
+        skillName: "LangGraph",
+        svgIcon: require("./assets/images/langgraphLogo.svg").default
+      },
+      {
+        skillName: "Vertex AI",
+        svgIcon: require("./assets/images/vertexAiLogo.svg").default
+      },
+      {
+        skillName: "Vertex RAG",
+        svgIcon: require("./assets/images/ragAgentLogo.svg").default
+      },
+      {
+        skillName: "Gemini",
+        svgIcon: require("./assets/images/geminiLogo.svg").default
+      }
+    ]
   ],
   display: true // Set false to hide this section, defaults to true
 };

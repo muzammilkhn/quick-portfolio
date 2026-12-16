@@ -1,18 +1,42 @@
 @import "../../_globalColor";
 
+.software-skills-main-div {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 .dev-icons {
-  padding-left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0 0 12px;
   list-style: none;
   font-size: 3rem;
-  margin-bottom: 0px;
-  margin-top: 0px;
-  text-align: center;
 }
 
 .software-skill-inline {
-  display: inline-block;
-  margin-right: 20px;
-  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Pin first / last icons to the text edges */
+.software-skill-inline:first-child {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.software-skill-inline:last-child {
+  align-items: flex-end;
+  text-align: right;
 }
 
 .software-skill-inline > i {
@@ -26,6 +50,7 @@
 .skill-svg-icon {
   width: 3rem;
   height: 3rem;
+  display: block;
   filter: brightness(0) saturate(100%) invert(59%) sepia(6%) saturate(264%) hue-rotate(169deg) brightness(94%) contrast(87%);
 }
 
@@ -36,11 +61,42 @@
 .software-skill-inline > p {
   color: $subTitle;
   font-size: 10px;
+  margin: 4px 0 0;
+  line-height: 1.2;
+  max-width: 4.5rem;
 }
+
+.software-skill-inline:first-child > p {
+  text-align: left;
+}
+
+.software-skill-inline:last-child > p {
+  text-align: right;
+}
+
 .software-skill-inline > i:hover ~ p {
   color: $skillsColor;
 }
 
 .software-skill-inline:hover > p {
   color: $skillsColor;
+}
+
+@media (max-width: 768px) {
+  .dev-icons {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 16px;
+  }
+
+  .software-skill-inline:first-child,
+  .software-skill-inline:last-child {
+    align-items: center;
+    text-align: center;
+  }
+
+  .software-skill-inline:first-child > p,
+  .software-skill-inline:last-child > p {
+    text-align: center;
+  }
 }
