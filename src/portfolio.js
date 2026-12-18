@@ -56,7 +56,7 @@ const skillsSection = {
       "☁️ Handle backend & cloud workflows with SQL/NoSQL databases, cloud services, and modern tooling"
     ),
     emoji(
-      "🤖 Build intelligent AI agents and multi-agent workflows with LangChain, LangGraph and autonomous orchestration."
+      "🚀 Build intelligent AI agents and multi-agent workflows with LangChain, LangGraph and autonomous orchestration."
     ),
     emoji(
       "📚 Build context-aware RAG systems with document processing, embeddings, vector search and AI-powered applications."
@@ -148,29 +148,43 @@ const educationInfo = {
   ]
 };
 
-// Your top 3 proficient stacks/tech experience
+// Technical proficiency cards
 
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: true, // Set it to true to show Proficiency Section
+  title: "Technical Proficiency",
+  subtitle: "MY ENGINEERING TOOLKIT & SPECIALIZATIONS",
   experience: [
     {
-      Stack: "Mobile Apps / Design", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      title: "Mobile Engineering",
+      level: "Expert",
+      tone: "expert",
+      icon: "mobile",
+      skills: ["Flutter", "Dart", "Android", "iOS", "BLoC"]
     },
     {
-      Stack: "Backend",
-      progressPercentage: "60%"
+      title: "Backend Engineering",
+      level: "Advanced",
+      tone: "advanced",
+      icon: "backend",
+      skills: ["Python", "FastAPI", "REST", "Firebase", "SQL"]
     },
     {
-      Stack: "Integration of Third-Party Services and APIs",
-      progressPercentage: "70%"
+      title: "Agentic AI",
+      level: "Advanced",
+      tone: "advanced",
+      icon: "ai",
+      skills: ["LangChain", "LangGraph", "Deep Agents"]
     },
     {
-      Stack: "Programming",
-      progressPercentage: "80%"
+      title: "RAG & LLMs",
+      level: "Proficient",
+      tone: "proficient",
+      icon: "rag",
+      skills: ["Embeddings", "Vector Search", "LLM APIs"]
     }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: false
 };
 
 // Work experience section
@@ -187,7 +201,7 @@ const workExperiences = {
       desc: "Building AI-powered, healthcare-centric mobile solutions that improve patient care and clinical efficiency.",
       descBullets: [
         "Developing intelligent mobile applications for healthcare using AI, computer vision, and data-driven insights",
-        "Focused on secure, scalable, and user-friendly solutions aligned with real-world medical workflows"
+        "Integrating Agentic AI workflows and RAG solutions to streamline medical processes through secure, scalable, simplify user interactions."
       ]
     },
     {
